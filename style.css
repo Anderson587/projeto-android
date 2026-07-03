@@ -1,0 +1,106 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "idroid";
+    src: url(database/idroid.otf) format(opentype);
+}
+.destaque{
+    color: #25fc86;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color:#84E1AD;
+}
+header > p{
+    padding: 10px;
+    color:lightgray
+}
+h1{
+    padding-top: 30px;
+}
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 17em;
+    color: white;
+    background:linear-gradient(to bottom, #37C576,#1F6D41 );
+    text-align: center;
+    align-content: center;
+}
+nav{
+    display: flex;
+    padding-top: 60px;
+    gap: 40px;
+    text-align: justify;
+}
+nav>a{
+    text-decoration: None;
+    color: lightgray;
+}
+nav > a:hover{
+    background-color: rgba(77, 77, 233, 0.26);
+}
+footer{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #28fd88;
+    text-align: center;
+    background-color:#1F6D41;
+    padding-top: 10px;
+}
+footer>a{
+    text-decoration: none;
+    color: white;
+}
+body > article{
+    align-content: center;
+}
+article{ 
+    margin: auto;
+    width: 813px;
+    background-color: white;
+}
+h2{
+    font-family: "android",serif;
+    color: #1F6D41;
+    padding-left: 8px;
+    background:linear-gradient(to right,#3dcf7c62 30%,white 70%)
+    
+    
+}
+p{
+    text-indent: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+iframe{
+    height: 430px;
+    width: 780px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: auto;
+    padding-left: 0px;
+    
+}
+#foto-bugdroid{
+    width: 300px;
+    margin: auto;
+    display: block;
+}
+h3{
+    background-color: #1F6D41;
+    height: 40px;
+    width: 788px;
+    border-radius: 10px 10px 0px 0px;
+    padding-left: 13px;
+    padding-top: 16px;
+}
+aside{
+    background-color: #1F6D41;
+    margin: auto;
+    display: block;
+}
+/* Cores para usar no site
+    Cor do fundo:#84E1AD
+    Cor do fundo da caixa de H1: #30AB67
+    Cor da caixa onde vai a lista:#C5EBD6
+
+*/
